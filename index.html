@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HOUZI' Boba Tea Cafe</title>
+    <meta
+      name="description"
+      content="HOUZI' is a playful, cozy boba tea cafe serving milk teas, fruit teas, and golden specials."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand-mark" href="#top" aria-label="HOUZI' home">
+        <span>HOUZI'</span>
+      </a>
+      <nav>
+        <a href="#menu">Menu</a>
+        <a href="#about">Story</a>
+        <a href="#order">Order</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="bubble-field" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="hero-inner">
+          <div class="logo-orbit" aria-label="HOUZI' monkey mascot drinking boba">
+            <img src="assets/houzi-logo.jpeg" alt="HOUZI' monkey mascot drinking boba" />
+          </div>
+          <p class="eyebrow">Cozy boba cafe</p>
+          <h1 id="hero-title">HOUZI'</h1>
+          <p class="tagline">Sip Happiness. Stay Playful.</p>
+          <div class="hero-actions" aria-label="Hero actions">
+            <a class="button button-primary" href="#menu">View Menu</a>
+            <a class="button button-secondary" href="#order">Order Now</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <p class="eyebrow">Freshly shaken</p>
+          <h2 id="menu-title">A small menu with a big smile.</h2>
+          <p>
+            Creamy classics, bright fruit teas, and specials finished with chewy boba pearls.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-tilt>
+            <div class="card-bubbles" aria-hidden="true"></div>
+            <p class="menu-category">Milk Teas</p>
+            <h3>Classic Milk Tea</h3>
+            <p>Black tea, velvety milk, and slow-cooked tapioca pearls.</p>
+            <div class="menu-meta">
+              <span>Signature</span>
+              <strong>$5.50</strong>
+            </div>
+          </article>
+
+          <article class="menu-card featured" data-tilt>
+            <div class="card-bubbles" aria-hidden="true"></div>
+            <p class="menu-category">Specials</p>
+            <h3>Brown Sugar Boba</h3>
+            <p>Golden caramel swirls, fresh milk, and glossy brown sugar pearls.</p>
+            <div class="menu-meta">
+              <span>Best seller</span>
+              <strong>$6.25</strong>
+            </div>
+          </article>
+
+          <article class="menu-card" data-tilt>
+            <div class="card-bubbles" aria-hidden="true"></div>
+            <p class="menu-category">Fruit Teas</p>
+            <h3>Mango Fruit Tea</h3>
+            <p>Sunny mango, jasmine tea, popping pearls, and a bright citrus finish.</p>
+            <div class="menu-meta">
+              <span>Refreshing</span>
+              <strong>$5.95</strong>
+            </div>
+          </article>
+
+          <article class="menu-card" data-tilt>
+            <div class="card-bubbles" aria-hidden="true"></div>
+            <p class="menu-category">Milk Teas</p>
+            <h3>Matcha Latte</h3>
+            <p>Stone-ground matcha, creamy milk, and a honeyed boba base.</p>
+            <div class="menu-meta">
+              <span>Earthy</span>
+              <strong>$6.00</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="eyebrow">Our story</p>
+          <h2 id="about-title">A playful little cafe with a premium pour.</h2>
+          <p>
+            HOUZI' began with a simple idea: make every cup feel like a cozy pause.
+            Our smiling monkey mascot keeps the mood light while our teas stay carefully
+            brewed, layered, and finished with warm golden detail.
+          </p>
+        </div>
+
+        <div class="mascot-stage" aria-label="Animated HOUZI' mascot">
+          <img src="assets/houzi-logo.jpeg" alt="HOUZI' monkey sipping boba" />
+          <span class="sip-line" aria-hidden="true"></span>
+          <span class="blink" aria-hidden="true"></span>
+        </div>
+
+        <aside class="special-card" id="order" aria-label="Today's special">
+          <span>Today's Special</span>
+          <h3>Golden Brown Sugar Cloud</h3>
+          <p>Brown sugar boba, fresh milk, salted cream, and a caramel shimmer.</p>
+          <a class="button button-primary" href="mailto:hello@houzi.example">Order Now</a>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      <p>HOUZI' Boba Tea Cafe</p>
+      <p>Sip Happiness. Stay Playful.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
